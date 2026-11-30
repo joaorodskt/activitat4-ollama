@@ -27,20 +27,23 @@ Jo crec que si, sempre la mateixa
 
 | Llavor (seed) | Nom 1 | Nom 2 | Nom 3 | Són iguals? |
 | :- | :- | :- | :- | :- |
-| Cap (aleatòria) | | | | |
-| 42 | | | | |
+| Cap (aleatòria) | Ortoquinescents Cognitius | Semioiótica de les Portades de la Màquina | Simbiosi Algorítmica de Cocarrotes | No |
+| 42 | Sinestesia Visual Quantitzada | Sinestesia Visual Quantitzada | Sinestesia Visual Quantitzada | Si |
 
 ## Preguntes
 
 1. Quan la llavor és la mateixa, els tres noms són iguals o diferents? Proveu ara una altra llavor (per exemple, `--seed 43`): surt el mateix nom?
 
    **Resposta:**
+   Els noms són iguals
 
 2. Penseu en una situació en què voldríeu obtenir exactament la mateixa resposta dues vegades (per exemple, per trobar un error en un programa). Quina?
 
    **Resposta:**
+   En casos de fer proves en un codi, pot ser útil provar el mateix cas d'error per verificar si la nostra correcció ha funcionat
 
 3. Compareu els vostres noms amb els d'una altra persona de la classe que hagi fet servir la mateixa llavor. Són iguals? Per què creieu que pot passar?
 
    **Resposta:**
+   
 

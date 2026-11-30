@@ -5,6 +5,7 @@
 **Predicció (abans de començar):** què creieu que passarà si el model només pot triar entre 2 candidats? I si pot triar entre tots?
 
 **La vostra predicció:**
+Si pot triar entre només 2 canditats, les respostes possiblement són més parecides, si el model pot triar entre molts canditats hi ha més possibilitat d'obtenir diferents resultats.
 
 - `top_k`: només es consideren els *k* tokens més probables (`top_k` 0 desactiva aquest límit).
 - `top_p`: només es consideren els tokens més probables fins a sumar aquesta probabilitat (`top_p` 1 vol dir tots).
@@ -35,23 +36,25 @@
 
 | Configuració | temperature | top_k | top_p | Emojis diferents (de 15) |
 | :- | :- | :- | :- | :- |
-| A (referència) | 1 | 0 | 1 | |
-| B | 1 | 2 | 1 | |
-| C | 1 | 0 | 0.3 | |
-| D | 2.5 | 0 | 1 | |
-| E | 2.5 | 64 | 0.95 | |
+| A (referència) | 1 | 0 | 1 | 2 |
+| B | 1 | 2 | 1 | 2 |
+| C | 1 | 0 | 0.3 | 1 |
+| D | 2.5 | 0 | 1 | 7 |
+| E | 2.5 | 64 | 0.95 | 4 |
 
 ## Preguntes
 
 1. Ordeneu A, B i C de més a menys varietat. Per què `top_k` 2 i `top_p` 0.3 redueixen el nombre d'emojis diferents?
 
    **Resposta:**
+   C, A, B. top_k = 2 agafa només el 2 tokens amb més pobabilitat de predicció mentre top_k = 0 no té filtres. El top_p = 0.3 agafa el 30% de respostes més probables mentre top_p = 1 agafa totes les respostes.
 
 2. Quin valor de `top_k` hauria de tenir la configuració B perquè el model es comportés com si la temperatura fos 0? Per què?
 
    **Resposta:**
+   1, perquè així agafa la resposta més probable i tindrà molta precisió en les seves respostes.
 
 3. Compareu les configuracions D i E. Quants emojis diferents surten a cada una? Quin és l'emoji més inesperat o amb menys sentit com a resposta, i a quina configuració ha aparegut? Per què `top_k` i `top_p` ajuden a evitar respostes sense sentit quan la temperatura és alta?
 
    **Resposta:**
-
+   A la configuració D surten 7 i a la E surten 4 emojis diferents. "" és l'emoji més inesperat i va sortir amb la configuració D. Aquests paràmetres són com filtres que eliminen les respostes menys esperades, perquè si no volem respostes que no tenen sentit, definir aquests paràmetres són una bona opció.
