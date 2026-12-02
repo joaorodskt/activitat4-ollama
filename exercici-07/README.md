@@ -7,6 +7,7 @@ El **context** (`num_ctx`) és la «memòria de treball» del model: el nombre m
 **Predicció (abans de començar):** si el text és més llarg que el context, quina part creieu que oblidarà el model: el principi o el final?
 
 **La vostra predicció:**
+El final
 
 ## Preparar els textos
 
